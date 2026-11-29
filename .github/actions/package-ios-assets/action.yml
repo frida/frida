@@ -12,10 +12,10 @@ runs:
       run: |
         cd build
         mkdir -p release-assets
-        for arch in arm arm64; do
+        for flavour in arm arm64 arm64e-roothide; do
           ../subprojects/frida-core/tools/package-server-fruity.sh \
-              iphoneos-$arch \
+              iphoneos-$flavour \
               ios-assets \
-              release-assets/frida_${FRIDA_VERSION}_iphoneos-$arch.deb
+              release-assets/frida_${FRIDA_VERSION}_iphoneos-${flavour%-*}.deb
         done
       shell: bash
