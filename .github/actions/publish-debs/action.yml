@@ -9,7 +9,7 @@ runs:
   steps:
     - name: Create repo metadata
       run: |
-        archs="iphoneos-arm iphoneos-arm64 appletvos-arm64"
+        archs="iphoneos-arm iphoneos-arm64 iphoneos-arm64e appletvos-arm64"
         cd build
         rm -rf deb-repo-config
         mkdir deb-repo-config
