@@ -92,7 +92,7 @@ def bump_subproject(name: str, repo: Path):
     print(f"# {name}")
 
     if not (repo / "meson.build").exists():
-        run(["git", "submodule", "update", "--init", "--depth", "1", Path("subprojects") / repo], cwd=ROOT_DIR)
+        run(["git", "submodule", "update", "--init", "--depth", "1", repo.relative_to(ROOT_DIR)], cwd=ROOT_DIR)
     run(["git", "checkout", "main"], cwd=repo)
     run(["git", "pull"], cwd=repo)
 
