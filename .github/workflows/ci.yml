@@ -139,7 +139,7 @@ jobs:
               -f event_type=publish-prod-started \
               -f client_payload[frida_version]="${FRIDA_VERSION}"
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Publish frida-gadget-ios to npm
@@ -890,7 +890,7 @@ jobs:
       - name: Grab frida-core
         run: python tools/ensure-submodules.py frida-core
       - name: Install Go toolchain
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version-file: ${{ env.FRIDA_COMPILER_MOD }}
           cache-dependency-path: ${{ env.FRIDA_COMPILER_MOD }}
@@ -1051,7 +1051,7 @@ jobs:
       - name: Grab frida-core
         run: python tools/ensure-submodules.py frida-core
       - name: Install Go toolchain
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version-file: ${{ env.FRIDA_COMPILER_MOD }}
           cache-dependency-path: ${{ env.FRIDA_COMPILER_MOD }}
@@ -1191,7 +1191,7 @@ jobs:
       - name: Grab frida-core
         run: python tools/ensure-submodules.py frida-core
       - name: Install Go toolchain
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version-file: ${{ env.FRIDA_COMPILER_MOD }}
           cache-dependency-path: ${{ env.FRIDA_COMPILER_MOD }}
@@ -1335,7 +1335,7 @@ jobs:
       - name: Grab frida-core
         run: python tools/ensure-submodules.py frida-core
       - name: Install Go toolchain
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version-file: ${{ env.FRIDA_COMPILER_MOD }}
           cache-dependency-path: ${{ env.FRIDA_COMPILER_MOD }}
@@ -1518,7 +1518,7 @@ jobs:
       - name: Grab frida-core
         run: python tools/ensure-submodules.py frida-core
       - name: Install Go toolchain
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version-file: ${{ env.FRIDA_COMPILER_MOD }}
           cache-dependency-path: ${{ env.FRIDA_COMPILER_MOD }}
@@ -1755,7 +1755,7 @@ jobs:
       - name: Grab frida-core
         run: python tools/ensure-submodules.py frida-core
       - name: Install Go toolchain
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version-file: ${{ env.FRIDA_COMPILER_MOD }}
           cache-dependency-path: ${{ env.FRIDA_COMPILER_MOD }}
@@ -1911,7 +1911,7 @@ jobs:
       - name: Grab frida-core
         run: python tools/ensure-submodules.py frida-core
       - name: Install Go toolchain
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version-file: ${{ env.FRIDA_COMPILER_MOD }}
           cache-dependency-path: ${{ env.FRIDA_COMPILER_MOD }}
@@ -1993,7 +1993,7 @@ jobs:
           cloudflare-email: ${{ secrets.CF_EMAIL }}
           cloudflare-token: ${{ secrets.CF_TOKEN }}
       - name: Set up Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Grab frida-gum
